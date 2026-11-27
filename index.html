@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>finance management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="dompet">
+        <div id="kolom-utama">
+            <button class="pengaturan"></button>
+
+            <div class="profile">
+                <p class="nama-akun">Heikal</p>
+                <button class="akun"></button>
+            </div>
+            
+            <div class="saldo">
+                <h1>Saldo Berjalan</h1>
+                <h1 id="saldo-berjalan"></h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="pemasukan">
+            <label for="input-pemasukan">Pemasukan</label>
+            <p>Rp</p>
+            <input
+              type="text"
+              id="nominal"
+              name="nominal"
+              inputmode="numeric"
+              placeholder="0"
+              required
+              >
+        </div>
+
+        <div class="pengeluaran">
+            <label for="input-pengeluaran">Pengeluaran</label>
+            <p>Rp</p>
+            <input
+              type="text"
+              id="nominal"
+              name="nominal"
+              inputmode="numeric"
+              placeholder="0"
+              required
+              >
+        </div>
+    </main>
+    
+    <header class="history">
+    </header>
+</body>
+</html>
