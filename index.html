@@ -25,34 +25,43 @@
     </header>
 
     <main class="main">
-        <div class="pemasukan">
-            <label for="input-pemasukan">Pemasukan</label>
-            <p>Rp</p>
-            <input
-              type="text"
-              id="nominal"
-              name="nominal"
-              inputmode="numeric"
-              placeholder="0"
-              required
-              >
+        <div class="box pemasukan">
+            <label for="pemasukan" class="title pemasukan">Pemasukan</label>
+            
+            <div class="box-input">
+                <span>Rp</span>
+                <input
+                    type="text"
+                    id="input-pemasukan"
+                    name="nominal"
+                    inputmode="numeric"
+                    placeholder="0"
+                    required
+                    >
+            </div>
+
         </div>
 
-        <div class="pengeluaran">
-            <label for="input-pengeluaran">Pengeluaran</label>
-            <p>Rp</p>
-            <input
-              type="text"
-              id="nominal"
-              name="nominal"
-              inputmode="numeric"
-              placeholder="0"
-              required
-              >
+        <div class="box pengeluaran">
+            <label for="pengeluaran" class="title pengeluaran">Pengeluaran</label>
+
+            <div class="box-input">
+                <span>Rp</span>
+                <input
+                    type="text"
+                    id="input-pengeluaran"
+                    name="nominal"
+                    inputmode="numeric"
+                    placeholder="0"
+                    required
+                  >
+            </div>
+
         </div>
     </main>
     
     <header class="history">
+        <div>History</div>
     </header>
 </body>
 </html>
